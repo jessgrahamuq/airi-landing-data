@@ -1,13 +1,13 @@
 {
   "meta": {
     "dataset": "risk_repo",
-    "last_updated": "2026-12-06T15:13:25+00:00",
+    "last_updated": "2026-12-07T18:24:16+00:00",
     "source": "Airtable app32FOUBa5WcUfEO / AI Risk Database",
     "record_count": 1409,
-    "document_count": 74,
+    "document_count": 116,
     "domain_count": 7,
     "interpretation_title": "A mapped taxonomy of AI risks",
-    "interpretation": "The Repository catalogues 1,409 risks extracted from 74 source documents, mapped to a 7-domain taxonomy and coded on three causal dimensions. AI System Safety, Failures & Limitations is the most represented domain with 370 catalogued risks.",
+    "interpretation": "The Repository catalogues 1,409 risks extracted from 116 source documents, mapped to a 7-domain taxonomy and coded on three causal dimensions. AI System Safety, Failures & Limitations is the most represented domain with 370 catalogued risks.",
     "cta_url": "https://airisk.mit.edu/ai-risk-repository",
     "cta_label": "Explore the Repository →"
   },
